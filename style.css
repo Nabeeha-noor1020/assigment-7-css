@@ -1,0 +1,135 @@
+body{
+    background-color: #ac8181;
+    margin: 0%;
+}
+.nav {
+    position: sticky;
+    display: flex;                 
+    height: 60px;
+    background-color: rgb(9, 9, 9);
+    color: white;
+    gap: 300px;
+}
+.nav img {
+    width: 60px;
+    height: 45px;
+}
+.nav1{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    font-size: large;
+}
+.nav1:hover{
+    background-color: gray;
+}
+.srch {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+}
+button{
+    border-radius: 20px;
+        gap: 5px;
+
+}
+.prnt{
+    display: flex;
+    position: relative;
+}
+.child1{
+width: 300px;
+height: 710px;
+background-color: #ac8181;
+    overflow-y: scroll;
+    border: 2px solid black;
+
+}
+.child1 button{
+    width: 150px;
+    justify-content: space-around;
+    font-weight: bold;
+    padding: 5PX; 
+}
+
+h3{
+        color: rgb(255, 255, 255);
+ font-size: large;
+    font-weight: bold;
+}
+h3:hover{
+    color: bisque;
+    color: rgb(94, 82, 95);
+}
+a{
+    font-size: large;
+    font-weight: bold;
+    color: #633a42;
+}
+.child2{ 
+    width: 1000px;
+height:710px;
+background-color: #ac8181;
+padding-left: 15px;
+padding-right: 15px;
+ overflow-y: scroll;
+border: 2px solid black ;
+}
+h4{
+    font-weight: bolder;
+    font-style: italic;
+    font-size: 40px;
+    color: white;
+    
+
+
+}
+h4:hover{
+    color: rgb(78, 11, 37);
+    background-color: #ac8181;
+}
+div p{
+    font-family: 'Times New Roman', Times, serif;
+    font-style: oblique;
+    font-size: larger;
+        color: rgb(0, 0, 0);
+        line-height: 30px;
+
+}
+
+.artcl{
+    width: 300px;
+height: 710px;
+background-color: #ac8181;
+position:fixed;
+position: relative;
+border: 2px solid black;
+
+}
+.artcl1{
+color: rgb(0, 0, 0);
+font-family: 'Courier New', Courier, monospace;
+padding-left: 5px;
+font-style: italic;
+}
+
+.artcl .artcl1 p{
+    color: rgb(255, 255, 255);
+font-family: 'Times New Roman', Times, serif;
+font-size:15px ;
+}
+.artcl .artcl1 p:hover{
+    color: #633a42;
+}
+
+.artcl h5{
+color: white;
+font-family: 'Times New Roman', Times, serif;
+font-weight: bold;
+font-size:25px ;
+background-color: #ac8181;
+}
+.artcl h5:hover{
+    color: #633a42;
+}
